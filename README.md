@@ -1,0 +1,2 @@
+# -portafolio-equipo-
+Actividad seminario
